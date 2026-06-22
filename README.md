@@ -68,5 +68,5 @@ pytest -v
 - 이름: 윤일현 
 - 학번: 202620876
 - 이메일: dlfgus06@kku.ac.kr
-- GitHub: https://github.com/dlfgus/hiking_package.git
+- GitHub : https://github.com/dlfgus/hiking_package_project.git
 
